@@ -17,3 +17,7 @@
 
 - Tệp QC & báo cáo: `qc/qc_form.csv` (8/8 mục `yes`), `qc/review_log.csv` (20 dòng trạng thái `fixed`/`confirmed`), `report/team/group_report.md`, `TEAM.md`.
 - Ảnh kiểm chéo tiêu biểu: `d22_wa01.jpg`, `d22_wa03.jpg`, `d22_wa05.jpg`, `d22_wa08.jpg`, `d22_wa09.jpg`, `d22_wa11.jpg`, `d22_wa13.jpg`, `d22_wa20.jpg`.
+
+## Ghi chú nộp bài
+
+- Đã rà soát lần cuối hồ sơ nộp (TEAM.md, QC, báo cáo nhóm, exports); lưu ý nhóm 3 thành viên nên `verify-submission` báo yêu cầu 4–5 người, đã ghi trong TEAM.md để báo Lab Coach.
