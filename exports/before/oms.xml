@@ -71,7 +71,7 @@
     <box label="person" source="manual" occluded="1" xtl="0.00" ytl="172.00" xbr="382.00" ybr="639.00" z_order="0">
       <attribute name="seat">S3</attribute>
       <attribute name="age">adult</attribute>
-      <attribute name="belt">not_fastened</attribute>
+      <attribute name="belt">unknown</attribute>
       <attribute name="can_review">false</attribute>
     </box>
     <box label="item" source="manual" occluded="0" xtl="553.00" ytl="357.00" xbr="795.00" ybr="602.00" z_order="0">

@@ -33,4 +33,11 @@ python -m oms_lab check --input work/after --out reports/after --config config/l
 python -m oms_lab compare --before reports/before --after reports/after --out reports/compare
 python -m oms_lab strip-metadata
 python -m oms_lab verify-submission
+python -m src.qc_assist link-check --oms exports/after/oms.xml --pose exports/after/pose.xml --manifest work/images.jsonl --config config/lab.yaml --out reports/bonus_links
+python -m src.qc_assist compare-passes --pass1 exports/before --pass2 exports/after --manifest work/images.jsonl --config config/lab.yaml --out reports/bonus_compare
 ```
+
+## Công cụ Bonus (`src/qc_assist.py`)
+
+- Nhóm bổ sung công cụ kiểm tra tự động trong [src/qc_assist.py](../../src/qc_assist.py) kèm 4 unit test trong [tests/test_qc_assist.py](../../tests/test_qc_assist.py) (xem chi tiết lệnh chạy tại [src/README.md](../../src/README.md)).
+- `link-check` kiểm tra khóa liên kết `(image_uid, seat)` giữa `person` box và Pose 17 skeleton cùng độ phủ `pose_required=true` của manifest; `compare-passes` đối chiếu hai bản XML (ví dụ lượt 1 vs lượt 2 ở CP3 hoặc `before` vs `after`) về lệch nhãn, thuộc tính, ngưỡng IoU và PCK/scope để xuất CSV hỗ trợ đối chiếu nhanh vào `qc/review_log.csv`.
